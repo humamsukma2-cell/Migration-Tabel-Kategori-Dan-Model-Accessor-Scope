@@ -10,7 +10,7 @@
 <img width="581" height="224" alt="image" src="https://github.com/user-attachments/assets/b5751c93-03fb-4046-8c34-9dd4da5489d3" />
 
 ## 3. Buku dengan status_stok_badge
-<img width="742" height="293" alt="image" src="https://github.com/user-attachments/assets/f1d89caf-0c15-40ca-932a-6b5ef9c4c1e9" />
+<img width="989" height="395" alt="image" src="https://github.com/user-attachments/assets/b5d56b68-db0a-41f7-9501-0d54f87e8bc4" />
 
 ## 4. Buku terbaru `>=2024` (scope)
 <img width="734" height="134" alt="image" src="https://github.com/user-attachments/assets/5e6d5f92-77d3-47e7-a366-e352a07531e8" />
